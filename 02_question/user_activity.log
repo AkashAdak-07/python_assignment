@@ -1,0 +1,5 @@
+2025-11-30 20:48:27,860 - INFO - User 'akash' session started.
+2025-11-30 20:48:32,912 - INFO - User 'akash' performed action: Viewed Dashboard
+2025-11-30 20:48:39,598 - INFO - User 'akash' performed action: Uploaded a file
+2025-11-30 20:48:49,661 - INFO - User 'akash' performed action: Deleted a file
+2025-11-30 20:48:54,204 - INFO - User 'akash' logged out.
